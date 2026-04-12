@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1776006346587,
+      "tag": "0000_even_marten_broadcloak",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1776012794524,
+      "tag": "0001_nosy_skullbuster",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1776012820255,
+      "tag": "0002_huge_eddie_brock",
+      "breakpoints": true
+    }
+  ]
+}
